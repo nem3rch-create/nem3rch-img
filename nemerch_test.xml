@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-02 16:29">
+  <shop>
+    <name>немЭрч</name>
+    <company>немЭрч</company>
+    <url>https://vk.ru/nem3rch</url>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories><category id="1">Футболки</category></categories>
+    <offers>
+    <offer id="nm01-B-S" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Чёрный</param>
+      <param name="Размер">S</param>
+    </offer>
+    <offer id="nm01-B-M" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Чёрный</param>
+      <param name="Размер">M</param>
+    </offer>
+    <offer id="nm01-B-L" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Чёрный</param>
+      <param name="Размер">L</param>
+    </offer>
+    <offer id="nm01-B-XL" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Чёрный</param>
+      <param name="Размер">XL</param>
+    </offer>
+    <offer id="nm01-B-XXL" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Чёрный</param>
+      <param name="Размер">XXL</param>
+    </offer>
+    <offer id="nm01-W-S" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Белый</param>
+      <param name="Размер">S</param>
+    </offer>
+    <offer id="nm01-W-M" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Белый</param>
+      <param name="Размер">M</param>
+    </offer>
+    <offer id="nm01-W-L" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Белый</param>
+      <param name="Размер">L</param>
+    </offer>
+    <offer id="nm01-W-XL" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Белый</param>
+      <param name="Размер">XL</param>
+    </offer>
+    <offer id="nm01-W-XXL" group_id="1" available="true">
+      <name>Футболка оверсайз «Банка»</name>
+      <price>2490</price>
+      <oldprice>2990</oldprice>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_cover.png</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_white.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/01_black.jpg</picture>
+      <picture>https://raw.githubusercontent.com/nem3rch-create/nem3rch-img/main/size_table.jpg</picture>
+      <description>Футболка оверсайз «Банка» — плотная оверсайз-футболка из первой коллекции анти-мерча «немЭрч» (@nem3rch), серия «ОВОЩЕБАЗА».
+Оформление заказа бесплатное и без карты — бронирует нужный цвет и размер в первом тираже по спеццене. После заявки напишем вам в сообщения сообщества.
+
+Крой: полномерный оверсайз, спущенное плечо, плотный воротник кашкорсе.
+Ткань: кулирная гладь Пенье 270 г/м² (95% хлопок, 5% эластан).
+
+Размеры (меряйте свою футболку на столе, допуск ±2 см) — длина / ширина / рукав:
+S 70/60/25 см · M 73/62/25.5 см · L 76/64/26 см · XL 79/66/27 см · XXL 82/68/28 см.
+
+Уход: стирка наизнанку при 30°C, гладить с изнанки.</description>
+      <param name="Цвет">Белый</param>
+      <param name="Размер">XXL</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
